@@ -26,8 +26,8 @@ modules:
           - chmod +w ${FLATPAK_DEST}/lib/libtcl9.0.so
         sources:
           - type: archive
-            url: https://prdownloads.sourceforge.net/tcl/tcl9.0.2-src.tar.gz
-            sha256: e074c6a8d9ba2cddf914ba97b6677a552d7a52a3ca102924389a05ccb249b520
+            url: https://sourceforge.net/projects/tcl/files/Tcl/9.0.5/tcl9.0.5-src.tar.gz
+            sha256: 30976086a2aa577dca715736085d089ba32b4171f4fdac1798e115cf1b4e678d
             x-checker-data:
               type: html
               url: https://sourceforge.net/projects/tcl/rss
@@ -40,8 +40,8 @@ modules:
           - chmod +w ${FLATPAK_DEST}/lib/libtcl9tk9.0.so
         sources:
           - type: archive
-            url: https://prdownloads.sourceforge.net/tcl/tk9.0.2-src.tar.gz
-            sha256: 76fb852b2f167592fe8b41aa6549ce4e486dbf3b259a269646600e3894517c76
+            url: https://sourceforge.net/projects/tcl/files/Tcl/9.0.5/tk9.0.5-src.tar.gz
+            sha256: 89034276e316d4b0df9c94f3e7437e574d574751fc74880fc8bf0fffed69c629
             x-checker-data:
               type: html
               url: https://sourceforge.net/projects/tcl/rss
